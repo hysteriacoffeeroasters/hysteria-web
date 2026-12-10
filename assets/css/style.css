@@ -616,6 +616,27 @@ section { padding: clamp(3.5rem, 8vw, 7rem) var(--gut); }
 .menu-item-name { font-family: var(--serif); font-size: 1.15rem; }
 .menu-item-desc { font-size: 12.5px; color: var(--ink-3); margin-top: 5px; line-height: 1.6; }
 .menu-item-price { font-size: 13.5px; color: var(--white); margin-top: 0.9rem; font-weight: 400; letter-spacing: 0.03em; }
+/* Pestañas con fotos (p. ej. Pastelería): la foto ocupa el borde superior de la
+   tarjeta, a sangre, y el texto sigue con el mismo relleno de siempre. */
+.menu-grid.con-fotos .menu-item { padding-top: 0; }
+.menu-item-foto {
+  aspect-ratio: 4 / 3; overflow: hidden; background: #060606;
+  margin: 0 -1.5rem 1.3rem;
+}
+.menu-item-foto img { width: 100%; height: 100%; object-fit: cover; display: block; }
+.menu-item-foto.sin-foto {
+  display: flex; align-items: center; justify-content: center;
+  background: linear-gradient(160deg, #0E0E0E 0%, #060606 100%);
+}
+.menu-item-foto.sin-foto img { width: 22%; height: auto; opacity: 0.16; object-fit: contain; }
+/* En una sola columna no hay fila que emparejar: el colibrí solo ocuparía
+   pantalla, así que esos productos vuelven a la tarjeta de texto. 523 px es
+   lo que piden dos columnas de 260 más la línea y los bordes. */
+.menu-panel { container-type: inline-size; }
+@container (width < 523px) {
+  .menu-item.sin-foto .menu-item-foto { display: none; }
+  .menu-grid.con-fotos .menu-item.sin-foto { padding-top: 1.5rem; }
+}
 
 /* ── CÓMO PREPARAR TU CAFÉ ───────────────────────────────────────────────── */
 /* Franjas de cabecera: cada gran sección abre con una foto propia detrás de

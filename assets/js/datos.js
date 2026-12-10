@@ -414,6 +414,12 @@ const PROMOCIONES = {
    ---------------------------------------------------------------------------
    ✔ Tomado tal cual de "menú hysteria final (1).pdf".
      Si cambias el menú impreso, actualiza aquí también.
+
+   • foto → opcional, en cualquier producto: foto: 'assets/fotos/menu-x.jpg'
+            (horizontal 4:3; 900×675 basta). Si al menos un producto de una
+            pestaña tiene foto, esa pestaña pasa a tarjetas con imagen y los
+            que no tienen muestran el colibrí, para que la fila quede pareja.
+            Las pestañas sin ninguna foto se ven como siempre.
    --------------------------------------------------------------------------- */
 const MENU = [
   {
@@ -481,10 +487,10 @@ const MENU = [
     nota: 'Horneado el mismo día.',
     items: [
       { nombre: 'Arepa de yuca y queso', desc: '', precio: 7500 },
-      { nombre: 'Pan de chocolate',      desc: '', precio: 11000 },
-      { nombre: 'Croissant de queso',    desc: '', precio: 11000 },
-      { nombre: 'Croissant de almendra', desc: '', precio: 11000 },
-      { nombre: 'Hysteria Cookies',      desc: '', precio: 11000 },
+      { nombre: 'Pan de chocolate',      desc: '', precio: 11000, foto: 'assets/fotos/menu-pan-de-chocolate.jpg' },
+      { nombre: 'Croissant de queso',    desc: '', precio: 11000, foto: 'assets/fotos/menu-croissant-queso.jpg' },
+      { nombre: 'Croissant de almendra', desc: '', precio: 11000, foto: 'assets/fotos/menu-croissant-almendra.jpg' },
+      { nombre: 'Hysteria Cookies',      desc: '', precio: 11000, foto: 'assets/fotos/menu-hysteria-cookie.jpg' },
       { nombre: 'Arepa de choclo',       desc: '', precio: 14000 },
     ],
   },

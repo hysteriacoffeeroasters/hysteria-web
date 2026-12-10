@@ -510,19 +510,33 @@
               aria-controls="panel-${esc(g.id)}" aria-selected="${i === 0}"
               tabindex="${i === 0 ? '0' : '-1'}">${esc(g.nombre)}</button>`).join('');
 
-    panels.innerHTML = MENU.map((g, i) => `
+    // Una pestaña con al menos una foto pasa a tarjetas con imagen; los productos
+    // sin foto llevan el colibrí en el mismo marco para que la fila quede pareja.
+    // Las imágenes van con loading="lazy": las de pestañas ocultas no se piden
+    // hasta que alguien abre esa pestaña.
+    const fotoDe = it => puesto(it.foto)
+      ? `<div class="menu-item-foto"><img src="${esc(it.foto)}" alt="${esc(it.nombre)}"
+              width="900" height="675" loading="lazy" decoding="async"></div>`
+      : `<div class="menu-item-foto sin-foto" aria-hidden="true"><img src="/assets/logo/icono-white.png"
+              alt="" width="96" height="96" loading="lazy" decoding="async"></div>`;
+
+    panels.innerHTML = MENU.map((g, i) => {
+      const conFotos = g.items.some(it => puesto(it.foto));
+      return `
       <div class="menu-panel" role="tabpanel" id="panel-${esc(g.id)}"
            aria-labelledby="tab-${esc(g.id)}" tabindex="0" ${i === 0 ? '' : 'hidden'}>
-        <div class="menu-grid">
+        <div class="menu-grid${conFotos ? ' con-fotos' : ''}">
           ${g.items.map(it => `
-            <div class="menu-item${it.destacado ? ' destacado' : ''}">
+            <div class="menu-item${it.destacado ? ' destacado' : ''}${conFotos && !puesto(it.foto) ? ' sin-foto' : ''}">
+              ${conFotos ? fotoDe(it) : ''}
               <div class="menu-item-name">${esc(it.nombre)}</div>
               ${it.desc ? `<div class="menu-item-desc">${esc(it.desc)}</div>` : ''}
               <div class="menu-item-price">${money(it.precio)}</div>
             </div>`).join('')}
         </div>
         ${g.nota ? `<p class="menu-note">${esc(g.nota)}</p>` : ''}
-      </div>`).join('');
+      </div>`;
+    }).join('');
 
     function activar(b, enfocar) {
       $$('.mtab', tabs).forEach(x => {

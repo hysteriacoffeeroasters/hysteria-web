@@ -27,7 +27,7 @@ Todo se edita en `assets/js/datos.js` (ábrelo con el Bloc de notas). Estado act
 |---|---|---|---|---|---|---|
 | 🔴 Pasión | Lirio | 340 g | $39.500 | $11.500 | $17.000 | Colombia · Huila<br>Caturra · Nariño |
 | 🟣 Ilusión | Orquídea | 340 g | $59.500 | $15.800 | $20.800 | Borbón Rosado · Huila<br>Borbón Amarillo · Nariño |
-| 🔵 Deseo | Rosa | 340 g | $75.000 | $17.000 | $22.500 | Borbón Rojo · Huila |
+| 🔵 Deseo | Rosa | 340 g | $75.000 | $17.000 | $22.500 | Tabi · Huila |
 | 🟠 Euforia | Loto | 250 g | $75.000 | $17.000 | $22.500 | Borbón Naranja · Huila |
 
 Precios de `menú hysteria final (1).pdf`, fichas de `infografía hysteria final.pdf`.

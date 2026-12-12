@@ -284,19 +284,20 @@ const COLECCIONES = [
       parDeTazas: 22500,
     },
 
-    // Deseo tiene un solo lote activo: el Borbón Rojo.
+    // Deseo tiene un solo lote activo: el Tabi, que reemplazó al Borbón Rojo.
+    // Variedad y proceso salen de la etiqueta de la bolsa (dic 2026).
     lotes: [
       {
-        id: 'deseo-borbon-rojo',
+        id: 'deseo-tabi',
         imagen:      'assets/products/bolsa-deseo.jpg',
         origen:    'Huila',
-        variedad:  'Borbón Rojo',
-        proceso:   'Natural · Experimental',
-        notas:     'Chocolate · frambuesa · cáscara de naranja',
-        altura:    '1.750 msnm',
+        variedad:  'Tabi',
+        proceso:   'Natural · 120 h de fermentación',
+        notas:     '',            // ← pendiente: notas de cata del Tabi
+        altura:    '',            // ← pendiente
         productor: '',
         tueste:    'Medio',
-        perfil:    { aroma: 5, dulzura: 5, sabor: 4, acidez: 3, residual: 4, cuerpo: 3 },
+        // perfil: pendiente. Sin él, la web no pinta las barras.
         insignias: ['Edición limitada'],
         agotado:   false,
       },

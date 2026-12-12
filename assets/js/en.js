@@ -224,7 +224,7 @@ var DICCIONARIO_EN = {
   '2.200 msnm': '2,200 m.a.s.l.',
   'Cafés que trascienden las sensaciones del deseo, haciendo posible lo imposible y dejándonos en una realidad de sabores alucinantes, nuevos y complejos.': 'Coffees that transcend the sensations of desire, making the impossible possible and leaving us in a reality of astonishing flavors, new and complex.',
   'Procesos naturales y fermentaciones prolongadas': 'Natural processes and extended fermentations',
-  'Borbón Rojo': 'Red Bourbon',
+  'Natural · 120 h de fermentación': 'Natural · 120 h fermentation',
   'Chocolate · frambuesa · cáscara de naranja': 'Chocolate · raspberry · orange peel',
   '1.750 msnm': '1,750 m.a.s.l.',
   'Edición limitada': 'Limited edition',

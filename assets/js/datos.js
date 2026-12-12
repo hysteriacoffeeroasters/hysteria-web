@@ -293,11 +293,11 @@ const COLECCIONES = [
         origen:    'Huila',
         variedad:  'Tabi',
         proceso:   'Natural · 120 h de fermentación',
-        notas:     '',            // ← pendiente: notas de cata del Tabi
-        altura:    '',            // ← pendiente
+        notas:     'Avinado · frutos rojos · cacao oscuro · especiado',
+        altura:    '1.750 msnm',
         productor: '',
         tueste:    'Medio',
-        // perfil: pendiente. Sin él, la web no pinta las barras.
+        perfil:    { aroma: 5, dulzura: 5, sabor: 4, acidez: 3, residual: 4, cuerpo: 3 },
         insignias: ['Edición limitada'],
         agotado:   false,
       },

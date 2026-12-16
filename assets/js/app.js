@@ -43,7 +43,9 @@
     if (id === 'pasaporte') {
       return typeof PASAPORTE !== 'undefined' && !!PASAPORTE.activo;
     }
-    return !!buscarLote(id);
+    // Un lote agotado tampoco: si quedó en un carrito guardado, se saca y se avisa
+    const hit = buscarLote(id);
+    return !!hit && !hit.lote.agotado;
   }
 
   /* Precio vigente de una línea guardada. Cuando la colección tiene tamaños y

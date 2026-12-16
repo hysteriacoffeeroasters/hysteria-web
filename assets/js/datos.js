@@ -250,7 +250,7 @@ const COLECCIONES = [
         tueste:    'Medio',
         perfil:    { aroma: 3, dulzura: 3, sabor: 4, acidez: 3, residual: 4, cuerpo: 3 },
         insignias: [],
-        agotado:   false,
+        agotado:   true,
       },
       {
         id: 'ilusion-borbon-amarillo',
@@ -333,7 +333,7 @@ const COLECCIONES = [
         tueste:    'Medio',
         perfil:    { aroma: 5, dulzura: 5, sabor: 5, acidez: 3, residual: 4, cuerpo: 3 },
         insignias: ['Nuevo'],
-        agotado:   false,
+        agotado:   true,
       },
     ],
   },
